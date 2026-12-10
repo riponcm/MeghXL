@@ -55,7 +55,7 @@
     "multer": "^2.5.0",
     "qrcode": "^1.5.4",
     "qrcode-terminal": "^0.12.0",
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "supertest": "^7.3.0"
